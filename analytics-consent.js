@@ -28,7 +28,7 @@
   const banner = document.createElement('section');
   banner.className = 'analytics-banner';
   banner.setAttribute('aria-label', 'Preferencias de analítica');
-  banner.innerHTML = '<h2>Una pequeña pregunta sobre la analítica</h2><p>¿Nos permites usar Google Analytics para entender las visitas y mejorar esta web? Puedes navegar, comprar, descargar y contactar tanto si aceptas como si rechazas. <a href="/privacidad.html">Privacidad y analítica</a></p><p class="analytics-status" aria-live="polite"></p><div class="analytics-actions"><button type="button" data-choice="rejected">Rechazar analítica</button><button type="button" data-choice="accepted">Aceptar analítica</button><button type="button" data-close>Cerrar</button></div>';
+  banner.innerHTML = '<h2>Una pequeña pregunta sobre la analítica</h2><p>¿Nos permites usar Google Analytics para entender las visitas y mejorar esta web? Puedes navegar, comprar, descargar y contactar tanto si aceptas como si rechazas. <a href="/privacidad">Privacidad y analítica</a></p><p class="analytics-status" aria-live="polite"></p><div class="analytics-actions"><button type="button" data-choice="rejected">Rechazar analítica</button><button type="button" data-choice="accepted">Aceptar analítica</button><button type="button" data-close>Cerrar</button></div>';
   document.body.append(banner);
   let opener;
   function show() {
